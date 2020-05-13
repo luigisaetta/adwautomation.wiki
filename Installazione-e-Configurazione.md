@@ -6,5 +6,10 @@ A riguardo si seguano i passi descritti in: [Swingbench](http://www.dominicgiles
 
 2. Installazione del Python OCI SDK
 
-Si seguano i passaggi descritti in:
+Si seguano i passaggi descritti in: [Python SDK](https://docs.cloud.oracle.com/en-us/iaas/Content/API/Concepts/sdkconfig.htm)
+
+3. Scaricare da questo repository:
+
+run1.sh
+scala_atp.py
 
