@@ -15,3 +15,4 @@ Poi, si seguano i passaggi descritti in: [Python SDK](https://docs.cloud.oracle.
 run1.sh
 scala_atp.py
 
+Nello script run1.sh si deve sostituire ad XXXXX la pwd definita per l'utente SOE, nella fase di configurazione di Swingbench e di creazione dello schema dati (si veda step1).
