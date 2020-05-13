@@ -8,4 +8,10 @@ Per verificare lo scaling manuale, disabilitare l'autoscaling e lanciare
 
 scala_tp.py 
 
-con differenti valori per il numero di OCPU
+con differenti valori per il numero di OCPU.
+
+Esempio: 
+
+python3 scala_atp.py 4 False
+
+porta il umero di OCPU a 4.
